@@ -1,0 +1,8 @@
+Feature_set,k,ROC_AUC,ROC_AUC_sd,F1
+A. Polymer identity only,8,0.5954,0.0165,0.2704
+B. Polymer descriptors only,6,0.5954,0.0165,0.2704
+C. Particle physics only,10,0.6892,0.0496,0.5741
+D. Exposure/context only,9,0.5537,0.0455,0.4606
+E. Physics + exposure (no polymer),19,0.7304,0.0202,0.5993
+F. Full model,33,0.7215,0.0191,0.5638
+G. Full minus polymer identity,25,0.7148,0.0215,0.5762

@@ -1,0 +1,12 @@
+,Type,Subgroup,N,Accuracy,Precision,Recall
+0,Polymer,PE,16,0.9375,1.0,0.75
+1,Polymer,PP,13,0.5385,0.5,0.3333
+2,Polymer,PS,45,0.6444,0.7143,0.6
+3,Polymer,PVC,12,0.5833,0.7778,0.7
+4,Polymer,TWP,13,0.7692,1.0,0.5
+5,Model system,BV2,37,0.6757,0.8667,0.5652
+6,Model system,HMC3,17,0.8235,1.0,0.5714
+7,Model system,in_vivo_mouse,37,0.6757,0.6923,0.5294
+8,Model system,primary_mixed_glia,17,0.8824,0.7143,1.0
+9,Shape,fragment,37,0.8108,1.0,0.5625
+10,Shape,sphere,69,0.6522,0.6786,0.5588
