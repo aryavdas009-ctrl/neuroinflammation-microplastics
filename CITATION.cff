@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Explainable Machine Learning for Predicting Microplastic-Induced Neuroinflammation
+message: If you use this software or dataset, please cite it as below.
+type: software
+authors:
+  - given-names: Aryav
+    family-names: Das
+    affiliation: Northview High School, Georgia, United States
+license: MIT
+repository-code: "https://github.com/aryavdas009-ctrl/neuroinflammation-microplastics"
