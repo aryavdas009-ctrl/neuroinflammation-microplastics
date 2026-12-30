@@ -1,0 +1,2 @@
+arm_id,study_id,pub_year,polymer,size_nm,shape,surface,zeta_mV,dose_ug_mL,duration_h,model_system,endotoxin_tested,leachate_control,neuroinflammation,doi,notes
+ARM0001,STU0001,2024,PS,25,sphere,pristine,-21.0,5.0,48,primary_mixed_glia,0,0,1,10.xxxx/example,"example row - delete before use"
